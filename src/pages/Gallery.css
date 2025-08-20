@@ -1,0 +1,55 @@
+/* Main container for the Gallery page */
+.gallery-section {
+  max-width: 1280px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Gallery Grid Section */
+.gallery-grid-section {
+  padding: 2rem 0;
+}
+
+/* Image Grid */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .image-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .image-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Image Item */
+.image-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease-in-out;
+  /* Make the container square by setting a fixed height relative to its width */
+  padding-bottom: 75%;
+}
+
+.image-item:hover {
+  transform: scale(1.05);
+}
+
+/* Gallery Image */
+.gallery-image {
+  position: absolute; /* Position the image absolutely within its container */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+}

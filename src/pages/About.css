@@ -1,0 +1,185 @@
+/* Hero Section Styles */
+.hero-section {
+  position: relative;
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 1rem;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.hero-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.hero-subtext {
+  font-size: 1rem;
+  max-width: 600px;
+  margin-bottom: 1.5rem;
+}
+
+.hero-button {
+  padding: 0.75rem 2rem;
+  background-color: #4F6F52;
+  color: white;
+  border-radius: 9999px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #6D8B74;
+}
+
+/* General Section Styles */
+.about-section,
+.goal-section {
+  padding: 4rem 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.section-heading,
+.goal-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #4F6F52;
+  margin-bottom: 2rem;
+}
+
+.story-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .story-content {
+    flex-direction: row;
+    gap: 3rem;
+  }
+}
+
+.story-paragraph {
+  flex: 1;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #374151;
+}
+
+/* Our Goal Section Styles */
+.goal-section {
+  background-color: #F0F9EB; /* Light green background */
+  border-radius: 1rem;
+  margin: 2rem auto;
+  padding: 0; /* Remove padding to allow the child container to control it */
+  overflow: hidden; /* This is crucial for the layout to not break */
+}
+
+.goal-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0; /* Remove gap as items will be sized by flex-basis */
+}
+
+@media (min-width: 768px) {
+  .goal-content-wrapper {
+    flex-direction: row;
+    align-items: stretch;
+  }
+}
+
+.goal-image-container {
+  position: relative;
+  flex-basis: 50%; /* Set the image container to 50% width */
+  width: 100%;
+  background-color: #4F6F52; /* Dark green background */
+  border-radius: 1rem 0 0 1rem; /* Rounded corners on the left only */
+  overflow: hidden;
+  box-shadow: none; /* Removed the bounce shadow */
+  animation: bounce 2s infinite;
+}
+
+@media (min-width: 768px) {
+  .goal-image-container {
+    border-radius: 1rem 0 0 1rem;
+  }
+}
+
+.goal-image-text {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  color: white;
+  font-size: 1.25rem;
+  font-weight: bold;
+  z-index: 10;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  max-width: 70%;
+}
+
+.goal-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.goal-text-container {
+  flex-basis: 50%; /* Set the text container to 50% width */
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.goal-heading {
+  text-align: left;
+}
+
+.goal-paragraph {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #374151;
+}
+
+/* Bounce Animation */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
